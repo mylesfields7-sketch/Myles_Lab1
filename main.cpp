@@ -4,5 +4,6 @@ using namespace std;
 int main()
 {
     cout << "Hello from Myles Fields! This is my first Git commit." << endl;
+    cout << "Git makes collaboration easy!" << endl;
     return 0;
 }
